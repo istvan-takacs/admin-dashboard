@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <div class="sidebar">
+
+        <!-- Logo area: icon + brand name together -->
+        <div class="sidebar-logo">
+            <img src="icons/view-dashboard.svg" alt="" class="icon icon-large">
+            <span>Dashboard</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#"><img src="icons/home.svg" alt="" class="icon"><span>Home</span></a></li>
+                <li><a href="#"><img src="icons/account.svg" alt="" class="icon"><span>Profile</span></a></li>
+                <li><a href="#"><img src="icons/message.svg" alt="" class="icon"><span>Messages</span></a></li>
+                <li><a href="#"><img src="icons/history.svg" alt="" class="icon"><span>History</span></a></li>
+                <li><a href="#"><img src="icons/check-circle.svg" alt="" class="icon"><span>Tasks</span></a></li>
+                <li><a href="#"><img src="icons/account-group.svg" alt="" class="icon"><span>Communities</span></a></li>
+            </ul>
+        </nav>
+        <!-- Secondary navigation — settings group -->
+        <nav class="sidebar-nav sidebar-nav--secondary">
+            <ul>
+                <li><a href="#"><img src="icons/cog.svg" alt="" class="icon"><span>Settings</span></a></li>
+                <li><a href="#"><img src="icons/help-circle.svg" alt="" class="icon"><span>Support</span></a></li>
+                <li><a href="#"><img src="icons/shield-lock.svg" alt="" class="icon"><span>Privacy</span></a></li>
+            </ul>
+    </nav>
+
+    </div>
+    <div class="content">
+        <header class="header">
+
+            <!-- Top row: search left, user info right -->
+            <div class="header-top">
+                <div class="header-search">
+                    <img src="icons/magnify.svg" alt="" class="icon">
+                    <input type="search" placeholder="Search...">
+                </div>
+                <div class="header-user-info">
+                    <img src="icons/bell.svg" alt="" class="icon">
+                    <div class="avatar avatar--small">IT</div>
+                    <span>Istvan Takacs</span>
+                </div>
+            </div>
+
+            <!-- Bottom row: greeting left, action buttons right -->
+            <div class="header-bottom">
+                <div class="header-greeting">
+                    <div class="avatar avatar--large">IT</div>
+                    <div>
+                        <p class="greeting-sub">Hi there,</p>
+                        <p class="greeting-name">Istvan Takacs</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button>New</button>
+                    <button>Upload</button>
+                    <button>Share</button>
+                </div>
+            </div>
+
+        </header>
+        <div class="cards-section">
+            <section class="projects-section">
+                <h2 class="section-title">My projects</h2>
+                <div class="projects-grid">
+                    <a href="https://brewlog.life/" target="_blank" rel="noopener" class="project-card">
+                        <h3 class="card-title">Brew Log</h3>
+                        <p class="description">A web app for tracking espresso parameters across hotels and shifts. Enables the user to log dose, extraction time, and grinder setting to dial in the perfect shot.</p>
+                        <div class="card-icons">
+                            <img src="icons/star-outline.svg" alt="Star" class="icon">
+                            <img src="icons/eye-outline.svg" alt="Watch" class="icon">
+                            <img src="icons/share-variant.svg" alt="Share" class="icon">
+                        </div>
+                    </a>
+                    <a href="https://istvan-takacs.github.io/movie-tracker" target="_blank" rel="noopener" class="project-card">
+                        <h3 class="card-title">Movie Tracker</h3>
+                        <p class="description">Browse upcoming theatrical and streaming releases powered by the TMDB API. Swipe to save to your watchlist or dismiss — Tinder-style. Built with vanilla JS, Firebase Firestore, and Google Auth.</p>
+                        <div class="card-icons">
+                            <img src="icons/star-outline.svg" alt="Star" class="icon">
+                            <img src="icons/eye-outline.svg" alt="Watch" class="icon">
+                            <img src="icons/share-variant.svg" alt="Share" class="icon">
+                        </div>
+                    </a>
+                    <a href="https://istvan-takacs.github.io/etch-a-sketch" target="_blank" rel="noopener" class="project-card">
+                        <h3 class="card-title">Etch-a-Sketch</h3>
+                        <p class="description">Browser-based sketching tool with a resizable grid, rainbow colour mode, and hex-based lightening and darkening. Built with vanilla HTML, CSS, and JavaScript.</p>
+                        <div class="card-icons">
+                            <img src="icons/star-outline.svg" alt="Star" class="icon">
+                            <img src="icons/eye-outline.svg" alt="Watch" class="icon">
+                            <img src="icons/share-variant.svg" alt="Share" class="icon">
+                        </div>
+                    </a>
+                    <a href="https://istvan-takacs.github.io/calculator" target="_blank" rel="noopener" class="project-card">
+                        <h3 class="card-title">Calculator</h3>
+                        <p class="description">Dark-themed calculator with full keyboard support, separate input and result displays, and clean operator chaining. Built with vanilla HTML, CSS, and JavaScript.</p>
+                        <div class="card-icons">
+                            <img src="icons/star-outline.svg" alt="Star" class="icon">
+                            <img src="icons/eye-outline.svg" alt="Watch" class="icon">
+                            <img src="icons/share-variant.svg" alt="Share" class="icon">
+                        </div>
+                    </a>
+                    <a href="https://istvan-takacs.github.io/sign-up-form" target="_blank" rel="noopener" class="project-card">
+                        <h3 class="card-title">Sign-up Form</h3>
+                        <p class="description">Sign-up form with client-side input validation, password requirements, custom fonts, and a flexbox layout. Built with vanilla HTML and CSS.</p>
+                        <div class="card-icons">
+                            <img src="icons/star-outline.svg" alt="Star" class="icon">
+                            <img src="icons/eye-outline.svg" alt="Watch" class="icon">
+                            <img src="icons/share-variant.svg" alt="Share" class="icon">
+                        </div>
+                    </a>
+                    <a href="https://github.com/istvan-takacs/Advent_of_Code" target="_blank" rel="noopener" class="project-card">
+                        <h3 class="card-title">Advent of Code</h3>
+                        <p class="description">A running journal of my Advent of Code 2025 progress — solutions, problem-solving approaches, and key lessons learned along the way.</p>
+                        <div class="card-icons">
+                            <img src="icons/star-outline.svg" alt="Star" class="icon">
+                            <img src="icons/eye-outline.svg" alt="Watch" class="icon">
+                            <img src="icons/share-variant.svg" alt="Share" class="icon">
+                        </div>
+                    </a>
+                </div>
+                </section>
+                <section class="announcements">
+                    <h2 class="section-title">Announcements</h2>
+                    <div class="announcements-card">
+                        <article class="announcement">
+                            <h3>Updated Project List</h3>
+                            <p>Have a look at some of the projects that I have done — I think they are quite neat.</p>
+                        </article>
+                        <article class="announcement">
+                            <h3>Have a lovely day!</h3>
+                            <p>Have a really nice day! Not much else to add here, just filling up this space with dummy content.</p>
+                        </article>
+                        <article class="announcement">
+                            <h3>Aren't the icons cute?</h3>
+                            <p>I think they look neat.</p>
+                        </article>
+                    </div>
+                </section>
+                <section class="trending">
+                <h2 class="section-title">Trending</h2>
+                <div class="trending-card">
+            <div class="trending-user">
+                <div class="avatar avatar--small avatar--purple">FP</div>
+                <div class="trending-text">
+                    <p class="trending-handle">@fake_person_1</p>
+                    <p class="trending-description">Working on something cool</p>
+                </div>
+            </div>
+            <div class="trending-user">
+                <div class="avatar avatar--small avatar--teal">FP</div>
+                <div class="trending-text">
+                    <p class="trending-handle">@fake_person_2</p>
+                    <p class="trending-description">Building a side project</p>
+                </div>
+            </div>
+            <div class="trending-user">
+                <div class="avatar avatar--small avatar--orange">FP</div>
+                <div class="trending-text">
+                    <p class="trending-handle">@fake_person_3</p>
+                    <p class="trending-description">Open source contributor</p>
+                </div>
+            </div>
+            <div class="trending-user">
+                <div class="avatar avatar--small avatar--green">FP</div>
+                <div class="trending-text">
+                    <p class="trending-handle">@fake_person_4</p>
+                    <p class="trending-description">Odin Project graduate</p>
+                </div>
+            </div>
+            
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
